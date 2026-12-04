@@ -22,6 +22,7 @@ A collection of coursework and projects from **CSC 20 at California State Univer
 | Matrix Calculator — Java Swing | Object-oriented matrix operations, desktop GUI, tests | [`MatrixCalculator-Java-Swing/`](MatrixCalculator-Java-Swing/) |
 | Matrix Calculator — Web | Interactive browser-based matrix calculator | [Separate GitHub repository](https://github.com/Telico760/MatrixCalculator-Web) |
 | Flask Addition Microservice | Python Flask, REST API, HTTP GET/POST, JSON, automated tests | [`Flask-Addition-Microservice/`](Flask-Addition-Microservice/) |
+| Lab 09 — Recursion | Recursive array sum, maximum, overloaded helper methods | [`src/Main/Lab09.java`](src/Main/Lab09.java) |
 
 > This is an archive of completed work, not a claim that every assignment in the course syllabus is represented here. Project details and setup requirements may differ between folders.
 
